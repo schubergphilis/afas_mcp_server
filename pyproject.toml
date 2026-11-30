@@ -55,7 +55,7 @@ document = [
     "mkdocstrings[python]==1.0.8",
 ]
 lint = [
-    "commitizen==4.19.3",
+    "commitizen==4.19.4",
     "complexipy==9.0.0",
     "pylint==4.1.4",
     # Held at 0.15.x on purpose, and ignored for >= 0.16 in .github/dependabot.yml: ruff 0.16
@@ -63,20 +63,20 @@ lint = [
     # fallback, UP017 on `datetime.UTC`). Both are valid at the 3.11 floor that `_CI/` and this
     # project share. Lift both once those findings are triaged.
     "ruff==0.15.22",
-    "ty==0.0.105",
+    "ty==0.0.108",
 ]
 quality = [
     "pyscn==1.33.2",
 ]
 security = [
-    "cyclonedx-bom==8.0.1",
+    "cyclonedx-bom==9.0.0",
     "cyclonedx-python-lib[json-validation]==11.12.0",
     "pip-audit==2.10.1",
 ]
 test = [
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "pytest-env==1.8.6",
+    "pytest-env==1.8.7",
     "pytest-html==4.2.0",
     "pytest-xdist==3.8.0",
     # Pin uv to match [tool.uv] required-version — tox-uv depends on the uv
