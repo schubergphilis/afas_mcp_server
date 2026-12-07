@@ -76,7 +76,7 @@ jobs:
 
       - name: Review the update
         if: steps.pr.outputs.review == 'true'
-        uses: anthropics/claude-code-action@acfe7992852970efb4fee683d63d628e3e52df67  # v1
+        uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c  # v1
         with:
           # Workload identity federation via repository variables; see claude.yaml for the rationale.
           anthropic_federation_rule_id: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
@@ -123,7 +123,7 @@ jobs:
           enable-cache: true
 
       - name: Run the maintenance checklist
-        uses: anthropics/claude-code-action@acfe7992852970efb4fee683d63d628e3e52df67  # v1
+        uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c  # v1
         with:
           # Workload identity federation via repository variables; see claude.yaml for the rationale.
           anthropic_federation_rule_id: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
