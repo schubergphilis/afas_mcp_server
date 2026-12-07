@@ -55,28 +55,28 @@ document = [
     "mkdocstrings[python]==1.0.8",
 ]
 lint = [
-    "commitizen==4.19.4",
+    "commitizen==4.20.1",
     "complexipy==9.0.0",
-    "pylint==4.1.4",
+    "pylint==4.1.5",
     # Held at 0.15.x on purpose, and ignored for >= 0.16 in .github/dependabot.yml: ruff 0.16
     # reports findings under `_CI/` that nobody has triaged yet (e.g. UP036 on the tomli
     # fallback, UP017 on `datetime.UTC`). Both are valid at the 3.11 floor that `_CI/` and this
     # project share. Lift both once those findings are triaged.
     "ruff==0.15.22",
-    "ty==0.0.108",
+    "ty==0.0.114",
 ]
 quality = [
     "pyscn==1.33.2",
 ]
 security = [
     "cyclonedx-bom==9.0.0",
-    "cyclonedx-python-lib[json-validation]==11.12.0",
+    "cyclonedx-python-lib[json-validation]==11.13.0",
     "pip-audit==2.10.1",
 ]
 test = [
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "pytest-env==1.8.7",
+    "pytest-env==1.8.8",
     "pytest-html==4.2.0",
     "pytest-xdist==3.8.0",
     # Pin uv to match [tool.uv] required-version — tox-uv depends on the uv
@@ -86,13 +86,13 @@ test = [
     # places the uv version appears, and one of them carries an image digest that has
     # to move with it.
     "uv==0.13.7",
-    "tox==4.67.15",
-    "tox-uv==1.37.9",
+    "tox==4.67.17",
+    "tox-uv==1.37.10",
 ]
 
 [build-system]
 # The upper bound tracks the pinned uv. Bump with `./workflow.cmd develop.bump-uv`.
-requires = ["uv_build>=0.8.15,<=0.13.9"]
+requires = ["uv_build>=0.8.15,<=0.13.10"]
 build-backend = "uv_build"
 
 [tool.pyscn.complexity]
